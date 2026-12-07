@@ -1,6 +1,6 @@
 # Hi, I'm Vladislav
 
-Senior Technical Writer and Documentation Engineer with 7 years of commercial experience documenting software and hardware, including 4 years building web-based documentation tools. I have written **hundreds interactive technical documents**, including API references, installation and configuration manuals, and implementation guides.
+Senior Technical Writer and Documentation Engineer, applying instructional design principles, with 7 years of commercial experience documenting software and hardware, including 4 years building web-based documentation tools for international FinTech. I have written **hundreds of interactive technical documents**, including API references, installation and configuration manuals, and implementation guides.
 
 I'm focusing on:
 
